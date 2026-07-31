@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayoung — 공주 Life Map</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <span class="badge">Personal Map</span>
+    <h1>Ayoung의 공주 지도</h1>
+    <p class="tagline">나와 연결된 장소와 공주대 근처 카페 — 마커를 클릭해 보세요</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p>
+        공주에서의 대학 생활, 산책, 맛집, 카페… 제 하루하루가 스며든 장소들을 지도에 담았습니다.
+        이모지 마커를 누르면 각 장소의 소개가 팝업으로 열립니다.
+      </p>
+    </section>
+
+    <div class="legend">
+      <span class="legend-item"><span class="legend-dot"></span> 나의 장소</span>
+      <span class="legend-item"><span class="legend-dot cafe"></span> 카페 (별점 4.0+)</span>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="place-sections"></div>
+  </main>
+
+  <footer class="footer">
+    <p>Made with Leaflet · 2026</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
